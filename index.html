@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <canvas id="stars" aria-hidden="true"></canvas>
@@ -140,9 +140,21 @@
           </article>
           <article class="card">
             <p class="card-kind">Développement</p>
-            <h3>Application de gestion en C# / WPF</h3>
-            <p>Application de bureau pour gérer des produits et des repas, avec liaison de données et sauvegarde en JSON.</p>
-            <ul class="tags small"><li>C#</li><li>WPF</li><li>JSON</li></ul>
+            <h3>AppCourse : gestion de produits et de recettes</h3>
+            <p>Application en C# pour gérer ses produits et ses recettes, avec liaison de données et sauvegarde en JSON.</p>
+            <ul class="tags small"><li>C#</li><li>.NET MAUI</li><li>JSON</li></ul>
+            <div class="card-links">
+              <a href="#projet-appcourse">Voir le projet en détail →</a>
+            </div>
+          </article>
+          <article class="card">
+            <p class="card-kind">Projet perso</p>
+            <h3>Jeux créés avec l'IA</h3>
+            <p>Petits jeux jouables dans le navigateur, conçus en m'appuyant sur une IA pour le code, puis testés et ajustés par moi.</p>
+            <ul class="tags small"><li>JavaScript</li><li>IA générative</li></ul>
+            <div class="card-links">
+              <a href="#projet-jeux">Voir les jeux →</a>
+            </div>
           </article>
           <article class="card">
             <p class="card-kind">Projet perso</p>
@@ -249,6 +261,79 @@ interface FastEthernet0/1
       </div>
     </section>
 
+    <!-- PROJET : APPCOURSE -->
+    <!-- À COMPLÉTER : textes à vérifier, captures à déposer dans assets/appcourse/ -->
+    <section id="projet-appcourse" class="page section doc-page" data-nav="projets">
+      <div class="container">
+        <a href="#projets" class="back-link">← Retour aux projets</a>
+        <p class="kicker">Développement · C# / .NET MAUI</p>
+        <h2>AppCourse : gérer ses produits et ses recettes</h2>
+        <p class="lead">Objectif : une application simple pour enregistrer ses produits, composer des recettes à partir de ces produits et retrouver ses données d'une session à l'autre.</p>
+        <ul class="tags">
+          <li>C#</li><li>.NET MAUI</li><li>Liaison de données (MVVM)</li><li>Sauvegarde JSON</li>
+        </ul>
+
+        <h3>Captures d'écran</h3>
+        <div class="gallery">
+          <!-- Remplacer chaque bloc par : <figure><img src="assets/appcourse/accueil.png" alt="…" loading="lazy"><figcaption>…</figcaption></figure> -->
+          <figure><div class="shot-placeholder">Capture à venir</div><figcaption>Écran d'accueil</figcaption></figure>
+          <figure><div class="shot-placeholder">Capture à venir</div><figcaption>Liste des produits</figcaption></figure>
+          <figure><div class="shot-placeholder">Capture à venir</div><figcaption>Création d'une recette</figcaption></figure>
+        </div>
+
+        <h3>Fonctionnalités</h3>
+        <ul class="improve">
+          <li>Ajouter, modifier et supprimer des produits.</li>
+          <li>Composer des recettes à partir des produits enregistrés.</li>
+          <li>Sauvegarde automatique des données au format JSON.</li>
+        </ul>
+
+        <h3>Ce que j'ai appris</h3>
+        <ol class="steps">
+          <li><strong>Séparer l'affichage et la logique.</strong> Les écrans sont reliés aux données par la liaison de données : quand une valeur change, l'interface se met à jour toute seule.</li>
+          <li><strong>Sauvegarder et recharger des données.</strong> Les produits et les recettes sont enregistrés dans un fichier JSON, relu au démarrage de l'application.</li>
+        </ol>
+
+        <h3>Prochaines étapes</h3>
+        <ul class="improve">
+          <li>Terminer les fonctionnalités en cours.</li>
+          <li>Publier le code sur GitHub.</li>
+        </ul>
+        <a href="#projets" class="back-link">← Retour aux projets</a>
+      </div>
+    </section>
+
+    <!-- PROJET : JEUX CRÉÉS AVEC L'IA -->
+    <!-- À COMPLÉTER : un bloc <article> par jeu, avec son lien et sa capture (assets/jeux/) -->
+    <section id="projet-jeux" class="page section doc-page" data-nav="projets">
+      <div class="container">
+        <a href="#projets" class="back-link">← Retour aux projets</a>
+        <p class="kicker">Projet perso · IA générative</p>
+        <h2>Jeux créés avec l'IA</h2>
+        <p class="lead">J'utilise une IA comme assistant de développement : je décris le jeu que je veux, je fais générer le code, puis je teste, corrige et ajuste jusqu'à obtenir un jeu jouable.</p>
+
+        <h3>Les jeux</h3>
+        <div class="gallery">
+          <figure>
+            <div class="shot-placeholder wide">Capture à venir</div>
+            <figcaption><strong>Nom du jeu 1</strong> — une phrase sur le principe. <a href="#" target="_blank" rel="noopener">Jouer →</a></figcaption>
+          </figure>
+          <figure>
+            <div class="shot-placeholder wide">Capture à venir</div>
+            <figcaption><strong>Nom du jeu 2</strong> — une phrase sur le principe. <a href="#" target="_blank" rel="noopener">Jouer →</a></figcaption>
+          </figure>
+        </div>
+
+        <h3>Ma méthode</h3>
+        <ol class="steps">
+          <li><strong>Définir le jeu.</strong> Règles, contrôles, condition de victoire : je rédige une description précise avant de demander du code.</li>
+          <li><strong>Générer puis comprendre.</strong> Je relis le code proposé pour savoir ce que fait chaque partie, plutôt que de le copier sans le lire.</li>
+          <li><strong>Tester et corriger.</strong> Je joue, je repère les bugs et je les fais corriger un par un, en vérifiant à chaque fois.</li>
+        </ol>
+        <a href="#projets" class="back-link">← Retour aux projets</a>
+      </div>
+    </section>
+
     <!-- CV (cette page peut défiler) -->
     <section id="cv" class="page section cv-page">
       <div class="container">
@@ -298,8 +383,8 @@ interface FastEthernet0/1
               <span class="where">Segmentation en 3 VLAN, routage inter-VLAN (router-on-a-stick) et relais DHCP vers un serveur DHCP / DNS / Web.</span>
             </li>
             <li>
-              <strong>Application de gestion en C# / WPF</strong>
-              <span class="where">Application de bureau pour gérer des produits et des repas : liaison de données et sauvegarde en JSON.</span>
+              <strong>AppCourse : application de gestion en C# / .NET MAUI</strong>
+              <span class="where">Gestion de produits et de recettes : liaison de données et sauvegarde en JSON.</span>
             </li>
           </ol>
         </div>
